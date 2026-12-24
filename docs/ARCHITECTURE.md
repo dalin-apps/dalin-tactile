@@ -212,4 +212,6 @@ fires every preset with 500 ms gaps for on-device tuning.
   mirrored here in [`STACK_DECISIONS.md`](./STACK_DECISIONS.md) and [`DEFERRED.md`](./DEFERRED.md)
   so this repo's docs stand alone.
 - The `demo/` folder is a self-contained, dependency-free local harness served by
-  `demo/server.mjs` that imports the freshly-built `dist/` directly.
+  `demo/server.mjs` that imports the freshly-built `dist/` directly. Local
+  `demo/index.html` intentionally omits `tactile-site`'s QR reveal and adds a
+  phone-visible Diagnostics section, while keeping Install and Usage identical.
